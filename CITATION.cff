@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Quadrature Filter Bank Design with Chaos Game Optimization (MATLAB)"
+type: software
+authors:
+  - family-names: "Karakaş"
+    given-names: "Mehmet Fatih"
+license: MIT
+repository-code: "https://github.com/karakasmf/cgo-qmf-filter-bank"
+preferred-citation:
+  type: article
+  title: "Complex Exponential Modulated Quadrature Filter Bank Design Based on Chaos Game Optimization Algorithm"
+  authors:
+    - family-names: "Karakaş"
+      given-names: "Mehmet Fatih"
+    - family-names: "Latifoğlu"
+      given-names: "Fatma"
+  journal: "The European Journal of Research and Development"
+  volume: 3
+  issue: 3
+  start: 14
+  end: 30
+  year: 2023
+  doi: "10.56038/ejrnd.v3i3.274"
+references:
+  - type: thesis
+    title: "Biyomedikal sinyallerin işlenmesine ve sınıflandırılmasına yönelik filtre tasarım yöntemlerinin geliştirilmesi"
+    authors:
+      - family-names: "Karakaş"
+        given-names: "Mehmet Fatih"
+    thesis-type: "PhD thesis"
+    institution:
+      name: "Erciyes University"
+    year: 2024

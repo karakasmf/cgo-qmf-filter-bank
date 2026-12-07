@@ -1,0 +1,17 @@
+# Results, figures and data are not part of the repository
+results/
+data/
+*.mat
+*.fig
+*.tif
+*.tiff
+*.png
+*.xls
+*.xlsx
+*.csv
+*.dat
+*.hea
+*.atr
+*.asv
+*.m~
+.DS_Store
